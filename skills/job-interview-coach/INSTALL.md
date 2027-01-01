@@ -1,0 +1,3 @@
+Import the skill ZIP where supported or unpack it into a job-interview-coach folder in your host's skill directory. Keep SKILL.md directly inside. Refresh and select Job Interview Coach. If your chat can read files, attach SKILL.md and both references and ask it to follow them for this session. Otherwise paste their text.
+
+Try “I'm interviewing for a supervisor job tomorrow. Ask me two questions in coaching mode.” Reply naturally. Say “retry”, “end” or “make my final pack”. Choose simulation for feedback at the end. No CV required. Remove names, contact details and confidential information. File handling and retention depend on your host.

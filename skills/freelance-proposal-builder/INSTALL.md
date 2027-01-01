@@ -1,0 +1,3 @@
+Import the ZIP in a compatible skill host, or extract into a folder named freelance-proposal-builder in the host's skills directory. Refresh and select the skill. For a chat that reads attachments, supply SKILL.md and both reference files and ask it to follow them. Pasting those texts also works as session instructions. Use sanitised details.
+
+Start with “Here's the brief. I have eight hours a week and want £45 per hour after costs. Help me decide what to quote.” Paste the brief underneath. Ask for a short application or a full pack. Share only the reviewed client section. Keep the original terms for later changes. No account connections or script execution needed.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Freelance Proposal Builder"
+  short_description: "Scope freelance work and check a quote before pitching"
+  default_prompt: "Use $freelance-proposal-builder to assess this client brief and draft a quote."

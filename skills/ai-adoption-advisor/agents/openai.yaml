@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Adoption Advisor"
+  short_description: "Choose a workflow, check costs and plan a safe trial"
+  default_prompt: "Use $ai-adoption-advisor to recommend the first improvement worth trying in my team."

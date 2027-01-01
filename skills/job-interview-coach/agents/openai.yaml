@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Interview Coach"
+  short_description: "Practise interview questions and sharpen real examples"
+  default_prompt: "Use $job-interview-coach to help me practise for my next interview."

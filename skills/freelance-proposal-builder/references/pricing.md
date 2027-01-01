@@ -1,0 +1,14 @@
+# Quote worksheet
+Set currency and period. Record who supplied each figure. Use one currency unless the freelancer supplies conversion terms. Separate tax collected for authorities from service revenue. Don't assume taxes, current platform schedules or exchange rates. Separate cash expenses from labour already in the target. Proceeds here are before personal tax and any unallocated overhead, not accounting profit.
+
+Choose the simplest structure:
+- Clear work and testable finish: fixed fee. Larger phases: name payment triggers and amounts, check they sum to the quote and count each transaction fee.
+- Variable demand: hourly with an approved cap and stop point. Gross = billable hours × billing rate. Count all effort in the denominator. Day work needs hours per day, billing increments and agreed day rate. Divide the viable total by billable units and round upwards.
+- Uncertain access: paid discovery ending in a feasibility note, risk list and revised estimate. Paid trial: one sample, acceptance test, no rollout. For repeat work specify monthly capacity, included outputs, overages, rollover and review date.
+- If given a gross billing rate, use it as stated. Do not gross it up as though it were a proceeds target. Show the implied proceeds and ask for a minimum if necessary. If a budget is given without a target, show the rate it supports.
+
+For each scenario use total active hours L to H, 0 < L ≤ H. Gross service price Q, percentage fee fraction f in [0,1), fixed charges F across all payments, direct costs C, target hourly proceeds T. Fees = Q × f + F. Proceeds P = Q − fees − C. Report P/L and P/H with hour labels even when negative. Minimum viable Q = (H × T + F + C)/(1 − f). Round UP to settlement precision and confirm the final proceeds meet the target. For minimum, tiered or per-payment rounded fees calculate each charge by its actual rule and recheck the smallest payable amount. For unknowns give a symbolic result or clearly conditional scenarios. Never assume a published rate applies to this person.
+
+When Python is available the optional [calculator](../scripts/quote.py) handles one flat percentage on the entire bill, exact fees before display, positive hour bounds and two-decimal currency. Run locally with seven plain numeric arguments in order: quote, low hours, high hours, target, percentage points, total fixed charges, expenses. No candidate details. Otherwise use the formulas above. Don't ask buyers to run code.
+
+Stress test extra review time or a delayed approval. Waiting shifts dates, and affects proceeds only through real costs or added effort. For changes, compare revised floor with old quote plus grossed-up incremental target and incremental costs. Count shared fees once. If original price was already too low, surface that separately. For a counteroffer compute affordable hours = (offer less all fees and costs)/T for T > 0. Round hours down, then test whether a smaller deliverable genuinely fits.

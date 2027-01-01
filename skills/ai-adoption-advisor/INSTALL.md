@@ -1,0 +1,3 @@
+Use a host that loads agent skills. Import the ZIP if supported, or extract into a folder called ai-adoption-advisor in your host's skills directory. Keep SKILL.md directly inside it with the other files alongside. Refresh the host and select AI Adoption Advisor. In a file-reading chat you can instead attach the extracted Markdown files and ask the assistant to follow SKILL.md for this session. That does not install it.
+
+Try “We chase missing paperwork every Friday. What should we change first?” Expect a specific next move. Ask for a detailed case if needed. Use fictional or permitted details only. No account connection or script required.

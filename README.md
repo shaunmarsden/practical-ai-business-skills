@@ -1,6 +1,6 @@
 # Practical AI Business Skills
 
-Five free tools for deciding what to sell, winning work and checking the result. Pick one ZIP below. Each includes its own instructions and editable source.
+Nine free AI skills for business owners, freelancers and jobseekers. Use them with compatible assistants such as Claude Code and Codex. Pick one ZIP below. Each includes its own instructions and editable source.
 
 | I want to… | Download | Explore |
 |---|---|---|
@@ -9,6 +9,10 @@ Five free tools for deciding what to sell, winning work and checking the result.
 | Respond when a rival is cheaper | [Beat Your Competitors](downloads/beat-your-competitors.zip?raw=true) | [Download report](examples/competitors.html?raw=true) · [Source](skills/beat-your-competitors) |
 | Decide whether a project pays for itself | [Business Case Builder](downloads/business-case-builder.zip?raw=true) | [Worked case](skills/business-case-builder/references/examples.md) · [Source](skills/business-case-builder) |
 | Check an agent's saved JSON answers | [AI Agent Output Checker](downloads/agent-evaluation-kit.zip?raw=true) | [Test cases](skills/agent-evaluation-kit/examples/cases.json) · [Source](skills/agent-evaluation-kit) |
+| How do I find companies that might buy my services? | [Find B2B Customers](downloads/find-b2b-customers.zip?raw=true) | [Example](examples/find-b2b-customers.md) · [Source](skills/find-b2b-customers) |
+| How do I practise for a job interview? | [Job Interview Coach](downloads/job-interview-coach.zip?raw=true) | [Example](examples/job-interview-coach.md) · [Source](skills/job-interview-coach) |
+| How much should I quote for freelance work? | [Freelance Proposal Builder](downloads/freelance-proposal-builder.zip?raw=true) | [Example](examples/freelance-proposal-builder.md) · [Source](skills/freelance-proposal-builder) |
+| Which tasks should my team automate first? | [AI Adoption Advisor](downloads/ai-adoption-advisor.zip?raw=true) | [Example](examples/ai-adoption-advisor.md) · [Source](skills/ai-adoption-advisor) |
 
 ## Start in a few minutes
 1. Download one ZIP from the table. GitHub’s green Code button downloads the entire collection.
