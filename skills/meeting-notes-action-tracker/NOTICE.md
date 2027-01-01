@@ -1,0 +1,1 @@
+Meeting Notes & Action Tracker by Shaun Marsden. Public catalogue edition adapted from [the original project](https://github.com/shaunmarsden/sibling-projects/tree/main/tools/evidence-labelled-meeting-notes). See LICENSE.

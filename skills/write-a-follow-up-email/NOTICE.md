@@ -1,0 +1,1 @@
+Write a Follow-Up Email by Shaun Marsden. Public catalogue edition adapted from [the original project](https://github.com/shaunmarsden/sibling-projects/tree/main/tools/the-quiet-follow-up). See LICENSE.

@@ -1,25 +1,41 @@
 # Practical AI Business Skills
 
-[Browse all nine skills and try the example prompts](https://shaunmarsden.github.io/practical-ai-business-skills/)
+[Browse all 20 downloads and worked examples](https://shaunmarsden.github.io/practical-ai-business-skills/) · [Free resources](https://shaunmarsden.github.io/practical-ai-business-skills/#resources)
 
-Nine free AI skills for business owners, freelancers and jobseekers. Use them with compatible assistants such as Claude Code and Codex. Pick one ZIP below. Each includes its own instructions and editable source.
+Choose a ZIP and import it into a compatible assistant or extract it into a folder named after the ZIP. Keep the supporting files together. Read INSTALL.md for a first question. Use anonymised data. Live research requires browsing. File export and code execution depend on your host.
 
-| I want to… | Download | Explore |
+| Skill | Free download | Source |
 |---|---|---|
-| Find a paid offer that fits my week | [Turn Skills into Income](downloads/turn-skills-into-income.zip?raw=true) | [Worked offer](examples/first-offer.md) · [Source](skills/turn-skills-into-income) |
-| Turn what I know into a usable product | [Create to Sell](downloads/create-to-sell.zip?raw=true) | [Handover kit](examples/handover.md) · [Source](skills/create-to-sell) |
-| Respond when a rival is cheaper | [Beat Your Competitors](downloads/beat-your-competitors.zip?raw=true) | [Download report](examples/competitors.html?raw=true) · [Source](skills/beat-your-competitors) |
-| Decide whether a project pays for itself | [Business Case Builder](downloads/business-case-builder.zip?raw=true) | [Worked case](skills/business-case-builder/references/examples.md) · [Source](skills/business-case-builder) |
-| Check an agent's saved JSON answers | [AI Agent Output Checker](downloads/agent-evaluation-kit.zip?raw=true) | [Test cases](skills/agent-evaluation-kit/examples/cases.json) · [Source](skills/agent-evaluation-kit) |
-| How do I find companies that might buy my services? | [Find B2B Customers](downloads/find-b2b-customers.zip?raw=true) | [Example](examples/find-b2b-customers.md) · [Source](skills/find-b2b-customers) |
-| How do I practise for a job interview? | [Job Interview Coach](downloads/job-interview-coach.zip?raw=true) | [Example](examples/job-interview-coach.md) · [Source](skills/job-interview-coach) |
-| How much should I quote for freelance work? | [Freelance Proposal Builder](downloads/freelance-proposal-builder.zip?raw=true) | [Example](examples/freelance-proposal-builder.md) · [Source](skills/freelance-proposal-builder) |
-| Which tasks should my team automate first? | [AI Adoption Advisor](downloads/ai-adoption-advisor.zip?raw=true) | [Example](examples/ai-adoption-advisor.md) · [Source](skills/ai-adoption-advisor) |
+| [Find B2B Customers](https://shaunmarsden.github.io/practical-ai-business-skills/find-b2b-customers/) | [ZIP](downloads/find-b2b-customers.zip?raw=true) | [Files](skills/find-b2b-customers) |
+| [Freelance Proposal Builder](https://shaunmarsden.github.io/practical-ai-business-skills/freelance-proposal-builder/) | [ZIP](downloads/freelance-proposal-builder.zip?raw=true) | [Files](skills/freelance-proposal-builder) |
+| [Beat Your Competitors](https://shaunmarsden.github.io/practical-ai-business-skills/beat-your-competitors/) | [ZIP](downloads/beat-your-competitors.zip?raw=true) | [Files](skills/beat-your-competitors) |
+| [Turn Skills into Income](https://shaunmarsden.github.io/practical-ai-business-skills/turn-skills-into-income/) | [ZIP](downloads/turn-skills-into-income.zip?raw=true) | [Files](skills/turn-skills-into-income) |
+| [Create to Sell](https://shaunmarsden.github.io/practical-ai-business-skills/create-to-sell/) | [ZIP](downloads/create-to-sell.zip?raw=true) | [Files](skills/create-to-sell) |
+| [Job Interview Coach](https://shaunmarsden.github.io/practical-ai-business-skills/job-interview-coach/) | [ZIP](downloads/job-interview-coach.zip?raw=true) | [Files](skills/job-interview-coach) |
+| [AI Adoption Advisor](https://shaunmarsden.github.io/practical-ai-business-skills/ai-adoption-advisor/) | [ZIP](downloads/ai-adoption-advisor.zip?raw=true) | [Files](skills/ai-adoption-advisor) |
+| [Business Case Builder](https://shaunmarsden.github.io/practical-ai-business-skills/business-case-builder/) | [ZIP](downloads/business-case-builder.zip?raw=true) | [Files](skills/business-case-builder) |
+| [AI Agent Output Checker](https://shaunmarsden.github.io/practical-ai-business-skills/agent-evaluation-kit/) | [ZIP](downloads/agent-evaluation-kit.zip?raw=true) | [Files](skills/agent-evaluation-kit) |
+| [Find My Next Job](https://shaunmarsden.github.io/practical-ai-business-skills/find-my-next-job/) | [ZIP](downloads/find-my-next-job.zip?raw=true) | [Files](skills/find-my-next-job) |
+| [Find Freelance Work](https://shaunmarsden.github.io/practical-ai-business-skills/find-freelance-work/) | [ZIP](downloads/find-freelance-work.zip?raw=true) | [Files](skills/find-freelance-work) |
+| [Career Explorer](https://shaunmarsden.github.io/practical-ai-business-skills/career-explorer/) | [ZIP](downloads/career-explorer.zip?raw=true) | [Files](skills/career-explorer) |
+| [Say It Plainly](https://shaunmarsden.github.io/practical-ai-business-skills/say-it-plainly/) | [ZIP](downloads/say-it-plainly.zip?raw=true) | [Files](skills/say-it-plainly) |
+| [Skill Author](https://shaunmarsden.github.io/practical-ai-business-skills/skill-author/) | [ZIP](downloads/skill-author.zip?raw=true) | [Files](skills/skill-author) |
+| [Clean My Spreadsheet](https://shaunmarsden.github.io/practical-ai-business-skills/clean-my-spreadsheet/) | [ZIP](downloads/clean-my-spreadsheet.zip?raw=true) | [Files](skills/clean-my-spreadsheet) |
+| [Meeting Notes & Action Tracker](https://shaunmarsden.github.io/practical-ai-business-skills/meeting-notes-action-tracker/) | [ZIP](downloads/meeting-notes-action-tracker.zip?raw=true) | [Files](skills/meeting-notes-action-tracker) |
+| [Check My Claims](https://shaunmarsden.github.io/practical-ai-business-skills/check-my-claims/) | [ZIP](downloads/check-my-claims.zip?raw=true) | [Files](skills/check-my-claims) |
+| [Write a Follow-Up Email](https://shaunmarsden.github.io/practical-ai-business-skills/write-a-follow-up-email/) | [ZIP](downloads/write-a-follow-up-email.zip?raw=true) | [Files](skills/write-a-follow-up-email) |
+| [Weekly Report Generator](https://shaunmarsden.github.io/practical-ai-business-skills/weekly-report-generator/) | [ZIP](downloads/weekly-report-generator.zip?raw=true) | [Files](skills/weekly-report-generator) |
+| [Project Delay Investigator](https://shaunmarsden.github.io/practical-ai-business-skills/project-delay-investigator/) | [ZIP](downloads/project-delay-investigator.zip?raw=true) | [Files](skills/project-delay-investigator) |
 
-## Start in a few minutes
-1. Download one ZIP from the table. GitHub’s green Code button downloads the entire collection.
-2. Import the ZIP into an assistant that supports skills. For folder installs, extract it into a subfolder named after the ZIP. Keep SKILL.md and the supporting files together.
-3. Select the skill and describe your situation. If you only have chat attachments, attach the extracted instructions and references and ask the assistant to follow them in that chat.
+## Free resources
+
+- [Practical AI Adoption](https://github.com/shaunmarsden/practical-ai-adoption) · Explore the guided browser notebook before choosing a pilot.
+- [Practical AI Sales Workflows](https://github.com/shaunmarsden/practical-ai-sales-workflows) · Choose a sales task and follow a step-by-step workflow.
+- [AI for Commercial Teams](https://github.com/shaunmarsden/ai-for-commercial-teams) · Plan how your team will practise and review AI-assisted work.
+- [Sales Conversation Gym](https://github.com/shaunmarsden/sales-conversation-gym) · Rehearse objections and stalled deals with fictional buyers.
+- [Sales Value Workshop](https://github.com/shaunmarsden/sales-value-workshop) · Run a workshop to agree on a problem and a useful measure.
+- [Book to Skill](https://github.com/shaunmarsden/book-to-skill) · Turn permitted books or courses into indexed reference files for an assistant.
+- [ChatSearch](https://github.com/shaunmarsden/chatsearch) · Search indexed Claude and ChatGPT history with a Chrome extension. Review permissions before installing.
 
 ## Try a real question
 <img src="assets/income.png" width="64" alt="Open book and arrow">
@@ -42,4 +58,4 @@ Illustrations of fictional examples. The interface depends on your assistant.
 ## Requirements
 Live comparisons need browsing. Downloads require file creation. The agent checker needs Python 3.9+ for automated checks. It checks specified fields only. The competitor report and business case tools include optional Python helpers. No separate paid API is required by these skills. Use anonymised inputs and review the evidence before acting.
 
-[Verify the ZIPs](downloads/SHA256SUMS) · [MIT licence](LICENSE) · Shaun Marsden
+[Testing and limits](TEST-RESULTS.md) · [Verify the ZIPs](downloads/SHA256SUMS) · [MIT licence](LICENSE) · Shaun Marsden

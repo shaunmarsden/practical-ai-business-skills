@@ -1,0 +1,1 @@
+Check My Claims by Shaun Marsden. Public catalogue edition adapted from [the original project](https://github.com/shaunmarsden/sibling-projects/tree/main/tools/claims-vs-evidence-checker). See LICENSE.

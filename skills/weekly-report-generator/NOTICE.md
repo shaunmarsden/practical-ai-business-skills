@@ -1,0 +1,1 @@
+Weekly Report Generator by Shaun Marsden. Public catalogue edition adapted from [the original project](https://github.com/shaunmarsden/sibling-projects/tree/main/tools/weekly-roundup-builder). See LICENSE.
