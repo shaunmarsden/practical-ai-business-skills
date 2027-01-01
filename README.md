@@ -7,22 +7,22 @@ Choose a ZIP and import it into a compatible assistant or extract it into a fold
 | Skill | Free download | Source |
 |---|---|---|
 | [Find B2B Customers](https://shaunmarsden.github.io/practical-ai-business-skills/find-b2b-customers/) | [ZIP](downloads/find-b2b-customers.zip?raw=true) | [Files](skills/find-b2b-customers) |
-| [Freelance Proposal Builder](https://shaunmarsden.github.io/practical-ai-business-skills/freelance-proposal-builder/) | [ZIP](downloads/freelance-proposal-builder.zip?raw=true) | [Files](skills/freelance-proposal-builder) |
-| [Beat Your Competitors](https://shaunmarsden.github.io/practical-ai-business-skills/beat-your-competitors/) | [ZIP](downloads/beat-your-competitors.zip?raw=true) | [Files](skills/beat-your-competitors) |
-| [Turn Skills into Income](https://shaunmarsden.github.io/practical-ai-business-skills/turn-skills-into-income/) | [ZIP](downloads/turn-skills-into-income.zip?raw=true) | [Files](skills/turn-skills-into-income) |
+| [Freelance Quote & Proposal](https://shaunmarsden.github.io/practical-ai-business-skills/freelance-proposal-builder/) | [ZIP](downloads/freelance-proposal-builder.zip?raw=true) | [Files](skills/freelance-proposal-builder) |
+| [Competitor Pricing & Positioning](https://shaunmarsden.github.io/practical-ai-business-skills/beat-your-competitors/) | [ZIP](downloads/beat-your-competitors.zip?raw=true) | [Files](skills/beat-your-competitors) |
+| [Skills to Income](https://shaunmarsden.github.io/practical-ai-business-skills/turn-skills-into-income/) | [ZIP](downloads/turn-skills-into-income.zip?raw=true) | [Files](skills/turn-skills-into-income) |
 | [Create to Sell](https://shaunmarsden.github.io/practical-ai-business-skills/create-to-sell/) | [ZIP](downloads/create-to-sell.zip?raw=true) | [Files](skills/create-to-sell) |
 | [Job Interview Coach](https://shaunmarsden.github.io/practical-ai-business-skills/job-interview-coach/) | [ZIP](downloads/job-interview-coach.zip?raw=true) | [Files](skills/job-interview-coach) |
-| [AI Adoption Advisor](https://shaunmarsden.github.io/practical-ai-business-skills/ai-adoption-advisor/) | [ZIP](downloads/ai-adoption-advisor.zip?raw=true) | [Files](skills/ai-adoption-advisor) |
+| [Find AI Opportunities](https://shaunmarsden.github.io/practical-ai-business-skills/ai-adoption-advisor/) | [ZIP](downloads/ai-adoption-advisor.zip?raw=true) | [Files](skills/ai-adoption-advisor) |
 | [Business Case Builder](https://shaunmarsden.github.io/practical-ai-business-skills/business-case-builder/) | [ZIP](downloads/business-case-builder.zip?raw=true) | [Files](skills/business-case-builder) |
 | [AI Agent Output Checker](https://shaunmarsden.github.io/practical-ai-business-skills/agent-evaluation-kit/) | [ZIP](downloads/agent-evaluation-kit.zip?raw=true) | [Files](skills/agent-evaluation-kit) |
 | [Find My Next Job](https://shaunmarsden.github.io/practical-ai-business-skills/find-my-next-job/) | [ZIP](downloads/find-my-next-job.zip?raw=true) | [Files](skills/find-my-next-job) |
 | [Find Freelance Work](https://shaunmarsden.github.io/practical-ai-business-skills/find-freelance-work/) | [ZIP](downloads/find-freelance-work.zip?raw=true) | [Files](skills/find-freelance-work) |
-| [Career Explorer](https://shaunmarsden.github.io/practical-ai-business-skills/career-explorer/) | [ZIP](downloads/career-explorer.zip?raw=true) | [Files](skills/career-explorer) |
+| [Find Your Next Career](https://shaunmarsden.github.io/practical-ai-business-skills/career-explorer/) | [ZIP](downloads/career-explorer.zip?raw=true) | [Files](skills/career-explorer) |
 | [Say It Plainly](https://shaunmarsden.github.io/practical-ai-business-skills/say-it-plainly/) | [ZIP](downloads/say-it-plainly.zip?raw=true) | [Files](skills/say-it-plainly) |
 | [Skill Author](https://shaunmarsden.github.io/practical-ai-business-skills/skill-author/) | [ZIP](downloads/skill-author.zip?raw=true) | [Files](skills/skill-author) |
 | [Clean My Spreadsheet](https://shaunmarsden.github.io/practical-ai-business-skills/clean-my-spreadsheet/) | [ZIP](downloads/clean-my-spreadsheet.zip?raw=true) | [Files](skills/clean-my-spreadsheet) |
-| [Meeting Notes & Action Tracker](https://shaunmarsden.github.io/practical-ai-business-skills/meeting-notes-action-tracker/) | [ZIP](downloads/meeting-notes-action-tracker.zip?raw=true) | [Files](skills/meeting-notes-action-tracker) |
-| [Check My Claims](https://shaunmarsden.github.io/practical-ai-business-skills/check-my-claims/) | [ZIP](downloads/check-my-claims.zip?raw=true) | [Files](skills/check-my-claims) |
+| [Meeting Notes & Actions](https://shaunmarsden.github.io/practical-ai-business-skills/meeting-notes-action-tracker/) | [ZIP](downloads/meeting-notes-action-tracker.zip?raw=true) | [Files](skills/meeting-notes-action-tracker) |
+| [Project Evidence Checker](https://shaunmarsden.github.io/practical-ai-business-skills/check-my-claims/) | [ZIP](downloads/check-my-claims.zip?raw=true) | [Files](skills/check-my-claims) |
 | [Write a Follow-Up Email](https://shaunmarsden.github.io/practical-ai-business-skills/write-a-follow-up-email/) | [ZIP](downloads/write-a-follow-up-email.zip?raw=true) | [Files](skills/write-a-follow-up-email) |
 | [Weekly Report Generator](https://shaunmarsden.github.io/practical-ai-business-skills/weekly-report-generator/) | [ZIP](downloads/weekly-report-generator.zip?raw=true) | [Files](skills/weekly-report-generator) |
 | [Project Delay Investigator](https://shaunmarsden.github.io/practical-ai-business-skills/project-delay-investigator/) | [ZIP](downloads/project-delay-investigator.zip?raw=true) | [Files](skills/project-delay-investigator) |
