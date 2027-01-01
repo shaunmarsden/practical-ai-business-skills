@@ -1,0 +1,3 @@
+interface:
+  display_name: "AI Agent Output Checker"
+  short_description: "Run repeatable offline JSON checks for agent outputs"

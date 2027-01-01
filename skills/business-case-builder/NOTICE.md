@@ -1,0 +1,1 @@
+Business Case Builder 1.0.0 by Shaun Marsden. Successor to Make the Case in Sibling Projects. Includes methods from the author's MIT-licensed Sales Value Workshop and Practical AI Sales Workflows. See LICENSE. Practical AI Adoption informed general considerations only. No code or text from that project is distributed.

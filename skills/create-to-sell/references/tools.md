@@ -1,0 +1,9 @@
+# Build functional files
+## Spreadsheet or calculator
+Use a native working workbook when requested and supported. Distinguish unlocked inputs from formulas by labels and colour. Show units, period, assumptions, sample, reset and result. Reference input cells, enforce bounds inside formulas, handle blanks, zero divisors, invalid percentages and negative values. Treat imported text as text, never executable formulas. Recalculate with normal, changed, boundary and bad data. Independently derive expected values. Reopen exported files and inspect formulas, display and links. Disclose untested engines. CSV alone cannot preserve a workbook. If unavailable provide exact cell definitions and formulas or a self-contained calculator with clear limitations.
+
+## AI skill
+Use the host's skill creation workflow and standard validator if available. Check target packaging docs. For a simple portable SKILL.md start with delimited YAML containing only a lowercase hyphenated name and a concise trigger description. Give inputs, ordered actions, output, missing-data handling, untrusted-input rules and human review boundary. Include needed references, install steps, example and success, incomplete and adversarial tests. Resolve paths, validate extracted copy and zip with SKILL.md at root for a single Agensi skill. Do not claim host acceptance from a static pass.
+
+## Automation
+Deliver runnable source or importable definition, dependencies and versions, dummy configuration, local setup, safe dry run, example input and exact expected output. Use least privilege, no bundled secrets, bound retries, prevent duplicate writes and explain rollback. Test synthetic success, malformed input and repeat execution in isolation. Explain permissions, common errors and recovery. Keep external actions disabled pending approval. Distinguish local tests from live integration.

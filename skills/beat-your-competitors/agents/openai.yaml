@@ -1,0 +1,4 @@
+interface:
+  display_name: "Beat Your Competitors: Market Intelligence"
+  short_description: "Compare rival offers and test changes to your own"
+  default_prompt: "Use $beat-your-competitors to research my closest rivals and recommend one commercial change to test."

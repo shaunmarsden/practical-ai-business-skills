@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Case Builder"
+  short_description: "Compare options and prepare an approval request"
+  default_prompt: "Use $business-case-builder to challenge my proposal and draft a decision paper."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create to Sell"
+  short_description: "Build, test and package a digital product for sale"
+  default_prompt: "Use $create-to-sell to turn my experience into a usable product and check it before launch."

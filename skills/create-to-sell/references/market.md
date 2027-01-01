@@ -1,0 +1,11 @@
+# Choose a product
+Use known experience, practical skills, owned assets, interests, time, budget, audience, preferred medium, income goal and reach as filters. Ask only for missing facts that change the decision. Stay within demonstrated expertise. Look for repeated tasks, mistakes, questions people pay to resolve or an underserved group using a clumsy workaround.
+
+Offer two or three distinct options. For each give buyer, moment of need, output, reason to pay, alternative, evidence or gap, estimated effort, reachable channel and main risk. Recommend one and show a usable excerpt.
+
+For research with browsing, search relevant marketplaces (including marketplaces used for comparable products, even when their rules may exclude this edition, Agensi for skills), seller pages and public discussions. Inspect a close paid substitute and a free workaround where available. Record page title, direct URL, date accessed, price and currency, promise, observable activity and review themes. Check multiple independent comments before calling a complaint recurring. Identify inaccessible pages or snippets. Avoid private accounts. Without browsing use supplied evidence only and give one precise search to close the largest gap.
+
+Separate verified facts, listing observations, creator reports, estimates, inference and unknowns. Never invent demand, search volume, sales or revenue. Asking prices, views, downloads, reviews and uses do not establish paid purchases. Compare outcome, support burden, distribution, rights, effort, credibility and what a careful ordinary prompt can deliver. Show why the extra work would matter.
+
+Choose one verdict with the decisive reason. BUILD for a feasible differentiated offer with credible buyer behaviour. BUILD A SMALLER VERSION when one task delivers most value. VALIDATE FIRST when purchase intent is unclear. REFINE THE IDEA for a fixable mismatch. DO NOT BUILD for blocked rights, unsafe claims or no credible benefit. No invented scores.
+Define a cheap test with sample, channel, timeframe, observable action and proposed continue/change/stop thresholds. A download tests interest only. Paid validation needs actual payment evidence. Never run the campaign yourself without authority.

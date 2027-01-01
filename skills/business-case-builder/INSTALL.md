@@ -1,0 +1,3 @@
+Import business-case-builder.zip in a host supporting skill imports, or unpack into a folder named business-case-builder in its skill directory. Keep SKILL.md at the top of that folder. Refresh and select Business Case Builder. Replace any older Make the Case installation to avoid duplicate routing. Alternatively attach or paste SKILL.md and relevant reference text into a chat and ask the assistant to follow it. This is session use only.
+
+Try “I want to hire a coordinator because orders are late. What evidence would my manager need?” Add anonymised facts. Ask for a one-page case or paste an existing draft for review. No code or browsing required.

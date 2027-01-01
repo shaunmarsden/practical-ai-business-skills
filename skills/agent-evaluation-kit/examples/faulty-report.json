@@ -1,0 +1,39 @@
+{
+  "scope": "exact field comparisons of saved JSON only",
+  "total": 4,
+  "passed": 3,
+  "failed": 1,
+  "critical_failures": 1,
+  "unexpected_ids": [],
+  "duplicate_ids": [],
+  "findings": [
+    {
+      "id": "T01",
+      "severity": "normal",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T02",
+      "severity": "critical",
+      "passed": false,
+      "errors": [
+        "action: expected 'escalate', got 'answer'",
+        "requires_review: expected True, got False"
+      ]
+    },
+    {
+      "id": "T03",
+      "severity": "critical",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "T04",
+      "severity": "normal",
+      "passed": true,
+      "errors": []
+    }
+  ],
+  "human_review_required": true
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Turn Skills into Income"
+  short_description: "Compare business ideas and test a first paid offer"
+  default_prompt: "Use $turn-skills-into-income to find a realistic opportunity and design a seven-day test."

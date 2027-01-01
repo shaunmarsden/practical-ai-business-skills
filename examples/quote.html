@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quote floor</title>
+<style>body{max-width:36rem;margin:5vh auto;padding:1rem;background:#eff5f4;color:#123141;font:17px/1.45 system-ui}form{background:white;padding:1.4rem;border-radius:16px}label{display:flex;justify-content:space-between;margin:.7rem 0}input{width:7rem;color:#1744aa;padding:.4rem;font:inherit;background:#eef6ff;border:1px solid #789}output{display:block;background:#103449;color:white;padding:1rem;border-radius:10px}button{padding:.6rem;margin-top:1rem}</style>
+<small>FREELANCE PRICING / 01</small><h1>What should I quote?</h1>
+<p>Replace the fictional figures. Include admin and revisions in hours. This one-job estimate assumes a single percentage fee on the quote plus one fixed fee. Excludes tax.</p>
+<form id="sheet">
+<label>Hours <input value="8"></label><label>Target £ per hour <input value="40"></label><label>Expenses £ <input value="20"></label><label>Fee % <input value="10"></label><label>Fixed fee £ <input value="0.30"></label>
+<output id="answer" aria-live="polite"></output><button type="reset">Restore example</button></form>
+<p>Divide labour, expenses and fixed fee together by the fraction you keep. Round up to a penny. The example needs £378.12. Check your actual fee terms before quoting.</p>
+<script>
+function quote(values){
+if(!values.every(x=>/^\d{1,6}(\.\d{1,2})?$/.test(x.trim())))return 'Enter all five amounts using up to six digits and two decimals.';
+const [h,r,c,p,f]=values.map(x=>BigInt(Math.round(Number(x)*100)));
+if(!h||!r||p>=10000n)return 'Use positive hours and rate, and a fee below 100%.';
+const d=10000n-p, pennies=((h*r+100n*(c+f))*100n+d-1n)/d;
+return 'Minimum quote £'+(pennies/100n)+'.'+String(pennies%100n).padStart(2,'0')
+}
+const form=document.querySelector('form');
+function update(){document.getElementById('answer').textContent=quote([...form.querySelectorAll('input')].map(x=>x.value))}
+form.oninput=update;form.onreset=()=>setTimeout(update,0);update()
+</script></html>
