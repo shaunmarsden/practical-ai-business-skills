@@ -1,5 +1,7 @@
 # Practical AI Business Skills
 
+[Browse all nine skills and try the example prompts](https://shaunmarsden.github.io/practical-ai-business-skills/)
+
 Nine free AI skills for business owners, freelancers and jobseekers. Use them with compatible assistants such as Claude Code and Codex. Pick one ZIP below. Each includes its own instructions and editable source.
 
 | I want to… | Download | Explore |
